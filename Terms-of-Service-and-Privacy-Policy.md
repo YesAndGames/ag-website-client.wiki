@@ -9,18 +9,19 @@
 5. __License:__ Yes And Games grants you a limited license ('__License__') for the purpose of accessing, as applicable downloading, and making use of the Website, Materials and Services (or any parts of such as Yes And Games may make available to you from time to time) and the related Rights for your own personal and non-commercial use in accordance with these Terms of Use. For the further avoidance of doubt, pursuant to clause 3, any rights you may have in respect of any elements or aspects of AG (including without limitation in respect of the in-game characters and Virtual Items) are strictly limited to a personal ‘license to use’ such as part of the License and at no time do you acquire any ownership rights in respect of such. Any contravention by you of these Terms of Use or any other terms or conditions notified to you by Yes And Games or any behavior which Yes And Games deems in its sole discretion is not in keeping with the intended spirit of participation in AG, immediately terminates the License, or such aspect of the License as Yes And Games may otherwise provide you notice of. Termination of the License, or any aspect of the License, by Yes And Games may without limitation also result in the taking of any of the further actions described in clause 16.
 
 6. __Restrictions:__ Under no circumstances, without the prior written approval of Yes And Games, may you:
-    1. Adapt, reproduce, store, distribute, print, display, publish or create derivative works from any part of the Website, Materials or Services other than in accordance with the License.
 
-    2. Modify or adapt (including through third parties and third party tools) the game client or its data, other than in the normal course of AG gameplay as permitted in accordance with the License.
+\t1. Adapt, reproduce, store, distribute, print, display, publish or create derivative works from any part of the Website, Materials or Services other than in accordance with the License.
 
-    3. Utilize any automated software or ‘bots’ in relation to your access or use of the Website, Materials or Services.
+\t2. Modify or adapt (including through third parties and third party tools) the game client or its data, other than in the normal course of AG gameplay as permitted in accordance with the License.
 
-    4. Knowingly perform any actions that may cause the computers used to support the Website, Materials and Services (the '__Servers__') to become overloaded or crash.
+\t3. Utilize any automated software or ‘bots’ in relation to your access or use of the Website, Materials or Services.
 
-    5. Connect to the Servers through any software other than the authorized game client software.
+\t4. Knowingly perform any actions that may cause the computers used to support the Website, Materials and Services (the '__Servers__') to become overloaded or crash.
 
-    6. Use any data gathering and extraction tools or software to extract information from the Website or utilize framing techniques to enclose any of the contents of the Website.
+\t5. Connect to the Servers through any software other than the authorized game client software.
 
-    7. Use any meta tags or other hidden text which incorporate Yes And Games’ name or any of its intellectual property including trade marks.
+\t6. Use any data gathering and extraction tools or software to extract information from the Website or utilize framing techniques to enclose any of the contents of the Website.
 
-    8. Perform in-game services during your use of the Website, Materials or Services for any form of compensation outside of AG.
+\t7. Use any meta tags or other hidden text which incorporate Yes And Games’ name or any of its intellectual property including trade marks.
+
+\t8. Perform in-game services during your use of the Website, Materials or Services for any form of compensation outside of AG.
