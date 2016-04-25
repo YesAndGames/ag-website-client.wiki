@@ -10,18 +10,18 @@
 
 6. __Restrictions:__ Under no circumstances, without the prior written approval of Yes And Games, may you:
 
-\t1. Adapt, reproduce, store, distribute, print, display, publish or create derivative works from any part of the Website, Materials or Services other than in accordance with the License.
+    1. Adapt, reproduce, store, distribute, print, display, publish or create derivative works from any part of the Website, Materials or Services other than in accordance with the License.
 
-\t2. Modify or adapt (including through third parties and third party tools) the game client or its data, other than in the normal course of AG gameplay as permitted in accordance with the License.
+    2. Modify or adapt (including through third parties and third party tools) the game client or its data, other than in the normal course of AG gameplay as permitted in accordance with the License.
 
-\t3. Utilize any automated software or ‘bots’ in relation to your access or use of the Website, Materials or Services.
+    3. Utilize any automated software or ‘bots’ in relation to your access or use of the Website, Materials or Services.
 
-\t4. Knowingly perform any actions that may cause the computers used to support the Website, Materials and Services (the '__Servers__') to become overloaded or crash.
+    4. Knowingly perform any actions that may cause the computers used to support the Website, Materials and Services (the '__Servers__') to become overloaded or crash.
 
-\t5. Connect to the Servers through any software other than the authorized game client software.
+    5. Connect to the Servers through any software other than the authorized game client software.
 
-\t6. Use any data gathering and extraction tools or software to extract information from the Website or utilize framing techniques to enclose any of the contents of the Website.
+    6. Use any data gathering and extraction tools or software to extract information from the Website or utilize framing techniques to enclose any of the contents of the Website.
 
-\t7. Use any meta tags or other hidden text which incorporate Yes And Games’ name or any of its intellectual property including trade marks.
+    7. Use any meta tags or other hidden text which incorporate Yes And Games’ name or any of its intellectual property including trade marks.
 
-\t8. Perform in-game services during your use of the Website, Materials or Services for any form of compensation outside of AG.
+    8. Perform in-game services during your use of the Website, Materials or Services for any form of compensation outside of AG.
