@@ -25,3 +25,57 @@
     7. Use any meta tags or other hidden text which incorporate Yes And Games’ name or any of its intellectual property including trade marks.
 
     8. Perform in-game services during your use of the Website, Materials or Services for any form of compensation outside of AG.
+
+7. __Recording and Streaming Gameplay:__ Subject at all times to the remaining provisions of these Terms of Use, the License provided for in clause 5 will also be deemed to provide you a limited license to stream your AG gameplay on live streaming sites (including for example and without limitation www.twitch.tv) and to record videos of your AG gameplay and post such videos on video sharing sites (including for example and without limitation YouTube). Subject at all times to any further restrictions or conditions specified by Yes And Games from time to time, such license from Yes And Games will also be deemed to allow you to include advertisements in such live streaming or recorded video content (together the '__Gameplay Content__') and otherwise monetize such Gameplay Content as may be allowed by such live streaming or video sharing sites (together the '__Gameplay Content Sites__'). The terms of this clause 7 are at all times subject to your compliance with any further obligations imposed by the applicable Gameplay Content Sites you wish to make the Gameplay Content available through. Notwithstanding the foregoing, you agree that on request from Yes And Games you will immediately arrange for the removal from or alteration of any Gameplay Content included on any Gameplay Content Sites and further agree that you will not pursue Yes And Games for any actual or potential loss you may suffer in such regard.
+
+8. __Indemnity:__ You agree to fully indemnify Yes And Games for any loss or damage it may suffer in contract, tort, equity, statute, regulation or otherwise, including without limitation any economic loss, loss of turnover, profits, business or goodwill, whether direct or consequential as a result of your breach of the License and your use or any third party use of any Gameplay Content created by you including, in respect of any third party claims against Yes And Games, its related parties, employees, contractors or agents.
+
+9. __Posting Policy:__ The following provisions ('__Posting Policy__') apply to any comments you post or any statements you make in any manner on the Website (which includes for the avoidance of doubt any associated forums) or any messages you send to other users of the Materials and Services (including as part of the AG gameplay) by any manner whether facilitated or otherwise allowable by the Materials and Services ('__Posts__'):
+
+    1. All Posts must represent your genuine opinion of the matter in question;
+
+    2. Personal abuse, foul language, inappropriate subject matter, obscene, harassing, threatening, hateful, or discriminatory or defamatory remarks of any nature, as may be determined by Yes And Games in its sole discretion, or Posts otherwise in contravention of any law or court order, are not permitted;
+
+    3. Posts advertising or promoting any person or entity or their goods or services without the prior written approval of Yes And Games are not permitted;
+
+    4. You grant Yes And Games a perpetual, non-revocable royalty-free license to:
+
+        1. make use of any Posts as Yes And Games deems appropriate in relation to any of the Website, Materials and Services or the promotion of the same; and
+
+        2. sub-license third parties, on such terms as Yes And Games deems appropriate, to make use of any Posts as Yes And Games deems appropriate in relation to any of the Website, Materials and Services or the promotion of the same;
+
+    5. Yes And Games reserves the right without notice, explanation or liability to:
+
+        1. restrict or remove your ability to make Posts;
+
+        2. disallow the posting of any specific Posts;
+
+        3. edit any specific Posts; and
+
+        4. completely remove any Posts from the Website or anywhere else related to the Materials and Services (including as part of the POE gameplay) where they appear or are stored; and
+
+    6. You agree to indemnify Yes And Games on demand for any loss or costs of whatever nature suffered by Yes And Games whether direct or consequential as a result of any breach by you of clauses 9(a)-9(c).
+
+10. __Image Policy:__ The following provisions ('__Image Policy__') apply to any images you make available in any manner in relation to any of the Website, Materials and Services (including as part of the AG gameplay) ('__Images__'):
+
+    1. All rights of whatever nature (including without limitation copyright, registered and unregistered trade mark rights, rights of personality, privacy, confidentiality and any other intellectual property rights) in any Images must belong to you or you must have the right to make the images available in relation to the Website, Materials and Services in accordance with this Image Policy;
+
+    2. Pornographic, obscene, harassing, threatening, hateful, discriminatory or defamatory Images, as may be determined by Yes And Games in its sole discretion, or Images otherwise in contravention of any law or court order, are not permitted;
+
+    3. You grant Yes And Games a perpetual, non-revocable royalty free licence to:
+
+        1. make use of any Images as Yes And Games deems appropriate in relation to any of the Website, Materials and Services or the promotion of the same; and
+
+        2. sub-license third parties, on such terms as Yes And Games deems appropriate, to make use of any Images as Yes And Games deems appropriate in relation to any of the Website, Materials and Services or the promotion of the same;
+
+    4. Yes And Games reserves the right without notice, explanation or liability to:
+
+        1. restrict or remove your ability to make Images available;
+
+        2. disallow the use of any specific Images;
+
+        3. edit any specific Images; or
+
+        4. completely remove any Images from the Website or anywhere else related to the Materials and Services where they appear or are stored; and
+
+    5. You agree to indemnify Yes And Games on demand for any loss or costs of whatever nature suffered by Yes And Games whether direct or consequential as a result of any breach by you of clauses 10(a)-(c).
