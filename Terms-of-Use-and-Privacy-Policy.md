@@ -137,3 +137,13 @@
 28. __Accessing Information:__ You are entitled to access any information which Yes And Games may hold about you and Yes And Games is obliged to provide this information to you as long as it has such information and such information can be readily retrieved. You are also entitled to request Yes And Games correct any inaccuracies in any information which Yes And Games holds about you. Yes And Games is entitled to charge you for the reasonable costs of retrieving, providing this information and as applicable correcting this information.
 
 29. __Providing Information:__ Notwithstanding any other provisions of these Terms of Use you agree that Yes And Games may provide any personal information it collects about you to its related companies, debt collection and credit reference agencies and any other parties it deems necessary in relation to providing you the Website, Materials and Services and exercising any lawful right Yes And Games, its related companies or debt collection and credit reference agencies may have.
+
+30. __Disclosing Information:__ You also agree that Yes And Games is entitled to disclose information it holds about you without your prior permission if Yes And Games reasonably believes that such disclosure is necessary to:
+
+    1. meet legal requirements;
+
+    2. comply with legal process or help to maintain the law;
+
+    3. protect Yes And Games’ rights or property or that of Yes And Games’ related companies; or
+
+    4. enforce these Terms of Use or any other agreement that Yes And Games may have with you.
