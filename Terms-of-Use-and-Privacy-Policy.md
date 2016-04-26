@@ -165,3 +165,11 @@
 38. __Disputes:__ In the event that you have a dispute in respect of, relating to or arising from any of the Website, Materials and Services you must immediately notify Yes And Games in writing giving details of the dispute.
 
 39. __Failure to Comply:__ Yes And Games accepts no liability for any failure to comply with these Terms of Use where such failure is due to circumstances beyond its reasonable control.
+
+40. __Waiver:__ If Yes And Games waives any rights available to it under these Terms of Use on one occasion, this does not mean that those rights will automatically be waived on any other occasion.
+
+41. __Severability:__ If any provision of these Terms of Use is held to be invalid, void, unenforceable or illegal for any reason, such provision shall be deemed to be severed from these Terms of Use, but only to the minimum extent necessary to avoid such issue and the remainder of any such provision as well as all other provisions of these Terms of Use shall continue in full force.
+
+42. __Entire Agreement:__ These Terms of Use constitute the entire agreement between you and Yes And Games in respect of their subject matter and supersede any previous understandings, representations or agreements on that subject matter.
+
+43. __Queries and Feedback:__ If you have any queries or feedback in regard to these Terms of Use please don’t hesitate to contact us via email at yesandgames@gmail.com.
