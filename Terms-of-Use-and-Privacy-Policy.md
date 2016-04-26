@@ -149,3 +149,7 @@
     4. enforce these Terms of Use or any other agreement that Yes And Games may have with you.
 
 31. __Combining Information:__ Yes And Games may combine any information which it collects from you or otherwise obtains, with information collected or otherwise obtained by its related companies.
+
+32. __Lost Data:__ In the event that any information or data (including without limitation in respect of in-game characters, game progression, Virtual Items, Guildium or general AG gameplay) relating to you or your use of any of the Website, Materials and Services held by Yes And Games or any third party on behalf of Yes And Games is lost, corrupted or otherwise no longer reasonably available or accessible as judged by Yes And Games in its sole discretion, you agree that to the greatest extent permissible at law Yes And Games will have no liability to you of any nature relating to any such information or data.
+
+33. __Accessing:__ You must take your own precautions to ensure that the process which you employ for accessing or making use of any of the Website, Materials and Services does not expose you to the risk of viruses, malicious computer code or other forms of interference which may damage your own computer system or any data contained therein. To the greatest extent permitted by law Yes And Games does not accept responsibility for any interference or damage to your computer system or any data contained therein which may arise in connection with your accessing or making use of any of the Website, Materials and Services.
