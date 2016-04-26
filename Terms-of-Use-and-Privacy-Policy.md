@@ -52,7 +52,7 @@
 
         3. edit any specific Posts; and
 
-        4. completely remove any Posts from the Website or anywhere else related to the Materials and Services (including as part of the POE gameplay) where they appear or are stored; and
+        4. completely remove any Posts from the Website or anywhere else related to the Materials and Services (including as part of the AG gameplay) where they appear or are stored; and
 
     6. You agree to indemnify Yes And Games on demand for any loss or costs of whatever nature suffered by Yes And Games whether direct or consequential as a result of any breach by you of clauses 9(a)-9(c).
 
@@ -103,3 +103,23 @@
 19. __Non-transferable:__ You are not entitled to transfer any Guildium you purchase (or any rights in respect of any Virtual Items including without limitation those you may purchase using Guildium) to any other person or entity, use such Guildium for the benefit of any other person or entity or deal with the Guildium or any rights or interest in the Guildium in any way, except as explicitly provided for in these Terms of Use.
 
 20. __Guildium Cancellation:__ Yes And Games reserves the right at any time without notice to cancel any Guildium previously acquired by you, as Yes And Games at its sole discretion deems appropriate. In addition, in the event of the cancellation of your Member Account any unused Guildium you currently hold will automatically be deemed to also be cancelled. To the greatest extent permitted by law Yes And Games will have no further liability to you with regard to any cancelled Guildium including with respect to any obligation to refund to you the purchase price paid for such Guildium.
+
+21. __Links:__ If you provide a link to the Website you agree that you will not use any Yes And Games logo, trade mark or other proprietary graphic as part of such link without the express prior approval of Yes And Games.
+
+22. __Collecting Information:__ Whenever you access or make use of any of the Website, Materials or Services, Yes And Games may as applicable collect the following types of information from you:
+
+    1. the IP address of your machine when connected to the internet and the domain name from which you are accessing the internet;
+
+    2. the operating system and the browser your computer uses and any search engine you are using;
+
+    3. the date and time you are visiting;
+
+    4. the URLs of the Website pages you visit;
+
+    5. information relating to the actions you undertake within AG;
+
+    6. any Posts or Images; and
+
+    7. any telemetry details (such as speed of your connection and how well AG gameplay is running) associated with your access and use of AG,
+
+as well as any other information you may explicitly provide Yes And Games in the course of accessing or making use of any of the Website, Materials or Services.
