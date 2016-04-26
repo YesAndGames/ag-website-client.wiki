@@ -147,3 +147,5 @@
     3. protect Yes And Games’ rights or property or that of Yes And Games’ related companies; or
 
     4. enforce these Terms of Use or any other agreement that Yes And Games may have with you.
+
+31. __Combining Information:__ Yes And Games may combine any information which it collects from you or otherwise obtains, with information collected or otherwise obtained by its related companies.
